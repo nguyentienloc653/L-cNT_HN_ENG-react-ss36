@@ -1,0 +1,32 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "taskName": "Hoc Redux",
+      "completed": false,
+      "priority": "MEDIUM"
+    },
+    {
+      "id": "2",
+      "taskName": "Hoc Redux Toolkit",
+      "completed": true,
+      "priority": "HIGH"
+    },
+    {
+      "taskName": "React",
+      "priority": "LOW",
+      "id": "95e2"
+    },
+    {
+      "taskName": "task1",
+      "completed": false,
+      "priority": "HIGH",
+      "id": "ed13"
+    },
+    {
+      "taskName": "Reac0",
+      "priority": "HIGH",
+      "id": "8ab2"
+    }
+  ]
+}
